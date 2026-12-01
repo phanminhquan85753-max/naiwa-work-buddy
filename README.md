@@ -7,6 +7,18 @@
 形象、动作和音效来自 [LIN4RUN/naiwa-desktop-pet](https://github.com/LIN4RUN/naiwa-desktop-pet)（MIT），
 本仓库只包含自己写的代码，不含任何素材文件。
 
+## ⬇️ 直接下载（最省事）
+
+**[下载 v1.0 开箱即用包（约 150MB）](https://github.com/phanminhquan85753-max/naiwa-work-buddy/releases/download/v1.0/naiwa-pet-v1.0.zip)**
+
+完整解压 → 双击 `奶娃上班鼓励器.exe` → 完成。不用编译、不用跑脚本，Win10 / Win11 自带 .NET Framework 4.8。
+
+懒得手动操作？把这句话丢给豆包（本地电脑模式），它自己会下载、解压、启动：
+
+> 你好豆包，帮我下载 GitHub 上 phanminhquan85753-max 的 naiwa-work-buddy 最新 Release，解压到桌面，然后运行里面的 exe
+
+这个包里带着原作的动画帧和音效（约 140MB），只适合个人学习交流。只要代码的话，走下面的源码构建。
+
 ## 它会做什么
 
 - **上班签到**：记下第一次打开的日子，之后显示「陪伴第 N 天」
@@ -27,7 +39,7 @@
 | 按住拖动 | 随便挪，松手受重力落到地上 |
 | 右键奶娃 | 菜单：大小 / 透明度 / 声音 / 倒计时 / 跳一段 / 工作时间 / 开机自启 / 退出 |
 
-## 怎么跑起来
+## 源码构建（进阶）
 
 ### 1. 准备素材
 
