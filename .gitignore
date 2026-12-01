@@ -1,0 +1,17 @@
+# 素材与音频：版权归原作者，体积大，不进仓库，用 setup-assets.ps1 生成
+assets/
+sound/
+
+# 编译产物
+*.exe
+*.exe.tmp
+*.pdb
+
+# 运行时生成
+settings.ini
+
+# 截图与调试残留
+preview*.png
+detail*.png
+效果图.png
+_scale_test/
