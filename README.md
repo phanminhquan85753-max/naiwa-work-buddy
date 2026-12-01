@@ -1,5 +1,7 @@
 # 奶娃 · 上班鼓励器
 
+<img src="docs/preview.png" width="720">
+
 一只住在桌面右下角的奶娃。外表是个卖萌桌宠，实际干的是打卡、倒计时、提醒你起来动动的活。
 
 形象、动作和音效来自 [LIN4RUN/naiwa-desktop-pet](https://github.com/LIN4RUN/naiwa-desktop-pet)（MIT），
