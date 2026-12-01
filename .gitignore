@@ -10,8 +10,8 @@ sound/
 # 运行时生成
 settings.ini
 
-# 截图与调试残留
-preview*.png
-detail*.png
-效果图.png
-_scale_test/
+# 截图与调试残留（仅根目录，docs/ 里的图要保留）
+/preview*.png
+/detail*.png
+/效果图.png
+/_scale_test/
